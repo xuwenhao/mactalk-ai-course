@@ -162,7 +162,7 @@ opentelemetry-sdk==1.45.3
 opentelemetry-semantic-conventions==0.66b3
 ormsgpack==1.13.1
 packaging==26.4
-pandas==3.1.2
+pandas==2.3.3
 pandocfilters==1.5.1
 paramiko==5.1.0
 parso==0.8.8
@@ -197,6 +197,7 @@ python-dateutil==4.0.0
 python-dotenv==1.2.4
 python-json-logger==4.2.0
 python-multipart==0.0.37
+pytz==2026.6
 pywinpty==3.1.2 ; os_name == 'nt'
 pyyaml==6.0.5
 pyzmq==27.3.0
